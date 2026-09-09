@@ -10,11 +10,11 @@ Apikee is an API key platform for building and securing products across multiple
 
 ## What’s here
 
-- [Apikee codebase](../apikee) | [website](../web)
-- [Node.js SDK](../node) | [npm](https://www.npmjs.com/package/apikee) | [contributing](../node/CONTRIBUTING.md)
-- [Python SDK](../python) | [PyPI](https://pypi.org/project/apikee/) | [contributing](../python/CONTRIBUTING.md)
-- [.NET SDK](../dotnet) | [NuGet](https://www.nuget.org/packages/Apikee/) | [contributing](../dotnet/CONTRIBUTING.md)
-- [Java SDK](../java) | [Maven Central](https://central.sonatype.com/artifact/dev.apikee/apikee-spring) | [contributing](../java/CONTRIBUTING.md)
+- [Apikee codebase](https://github.com/apikee-dev/apikee) | [docs](https://apikee.com/docs)
+- [Node.js SDK](https://www.npmjs.com/package/apikee) | [npm](https://www.npmjs.com/package/apikee) | [contributing](https://github.com/apikee-dev/node/blob/main/CONTRIBUTING.md)
+- [Python SDK](https://pypi.org/project/apikee/) | [PyPI](https://pypi.org/project/apikee/) | [contributing](https://github.com/apikee-dev/python/blob/main/CONTRIBUTING.md)
+- [.NET SDK](https://www.nuget.org/packages/Apikee) | [NuGet](https://www.nuget.org/packages/Apikee/) | [contributing](https://github.com/apikee-dev/dotnet/blob/main/CONTRIBUTING.md)
+- [Java SDK](https://central.sonatype.com/artifact/org.apikee-dev/apikee) | [Maven Central](https://central.sonatype.com/artifact/dev.apikee/apikee-spring) | [contributing](https://github.com/apikee-dev/java/blob/main/CONTRIBUTING.md)
 
 The other workspace projects support the broader Apikee product and infrastructure, but they are not open source.
 
@@ -39,18 +39,18 @@ The short version: the SDKs create and verify keys locally, the Apikee runtime l
 ## Links
 
 - [Apikee docs](https://apikee.com/docs) - product documentation, including OAuth and OpenID integrations.
+- [Docker image source](https://hub.docker.com/r/usmhic/apikee) - the container definition for the Apikee runtime.
 - [AI Premium License](https://apikee.com/billing/upgrade?plan=premium) - premium AI licensing and upgrade flow.
-- [Docker image source](../apikee/Dockerfile) - the container definition for the Apikee runtime.
 
 ## Contributing
 
 Want to help? Start here:
 
-- [Apikee contribution guide](../apikee/CONTRIBUTING.md)
-- [Node.js contribution guide](../node/CONTRIBUTING.md)
-- [Python contribution guide](../python/CONTRIBUTING.md)
-- [.NET contribution guide](../dotnet/CONTRIBUTING.md)
-- [Java contribution guide](../java/CONTRIBUTING.md)
+- [Apikee contribution guide](https://github.com/apikee-dev/apikee/blob/dev/CONTRIBUTING.md)
+- [Node.js contribution guide](https://github.com/apikee-dev/node/blob/main/CONTRIBUTING.md)
+- [Python contribution guide](https://github.com/apikee-dev/python/blob/main/CONTRIBUTING.md)
+- [.NET contribution guide](https://github.com/apikee-dev/dotnet/blob/main/CONTRIBUTING.md)
+- [Java contribution guide](https://github.com/apikee-dev/java/blob/main/CONTRIBUTING.md)
 
 Keep changes focused, add tests when behavior changes, and match the style already used in the target package.
 
