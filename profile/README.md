@@ -1,46 +1,52 @@
 # Apikee
 
-Apikee is an API key platform for building and securing products across multiple runtimes.
+Apikee is an open API-key platform for issuing, verifying, and managing keys across web and native applications.
 
 <p>
-  <img src="https://img.shields.io/badge/Open%20Source-5%20codebases-1677ff?style=for-the-badge" alt="5 codebases" />
+  <img src="https://img.shields.io/badge/Open%20Source-6%20codebases-1677ff?style=for-the-badge" alt="6 codebases" />
   <img src="https://img.shields.io/badge/SDKs-4%20packages-1677ff?style=for-the-badge" alt="4 SDKs" />
-  <img src="https://img.shields.io/badge/Docs-apikee.com%2Fdocs-1677ff?style=for-the-badge" alt="Docs" />
+  <img src="https://img.shields.io/badge/Docs-docs.apikee.dev-1677ff?style=for-the-badge" alt="Docs" />
 </p>
 
-## What’s here
+## Projects
 
-- [Apikee codebase](https://github.com/apikee-dev/apikee) | [docs](https://apikee.com/docs)
-- [Node.js SDK](https://www.npmjs.com/package/apikee) | [npm](https://www.npmjs.com/package/apikee) | [contributing](https://github.com/apikee-dev/node/blob/main/CONTRIBUTING.md)
-- [Python SDK](https://pypi.org/project/apikee/) | [PyPI](https://pypi.org/project/apikee/) | [contributing](https://github.com/apikee-dev/python/blob/main/CONTRIBUTING.md)
-- [.NET SDK](https://www.nuget.org/packages/Apikee) | [NuGet](https://www.nuget.org/packages/Apikee/) | [contributing](https://github.com/apikee-dev/dotnet/blob/main/CONTRIBUTING.md)
-- [Java SDK](https://central.sonatype.com/artifact/org.apikee-dev/apikee) | [Maven Central](https://central.sonatype.com/artifact/dev.apikee/apikee-spring) | [contributing](https://github.com/apikee-dev/java/blob/main/CONTRIBUTING.md)
-
-The other workspace projects support the broader Apikee product and infrastructure, but they are not open source.
+- [Platform](https://github.com/apikee-dev/platform) — web, Windows, macOS, iOS, iPadOS, and Android clients for organizations, projects, environments, API keys, activity, security, and integrations.
+- [Documentation](https://github.com/apikee-dev/docs) — Next.js and Fumadocs site with SDK, security, deployment, and integration guides.
+- [Node.js SDK](https://github.com/apikee-dev/node) — Express, Fastify, Hono, and framework-independent TypeScript support.
+- [Python SDK](https://github.com/apikee-dev/python) — FastAPI, Flask, and ASGI middleware and key verification.
+- [.NET SDK](https://github.com/apikee-dev/dotnet) — ASP.NET Core middleware, API attributes, Swagger integration, and NuGet publishing.
+- [Java SDK](https://github.com/apikee-dev/java) — Spring Boot autoconfiguration, filter integration, and Maven publishing.
 
 ## Quick Stats
 
 <p align="left">
-	<img src="https://img.shields.io/badge/core%20codebases-1-1677ff?style=for-the-badge" alt="1 core codebase" />
-	<img src="https://img.shields.io/badge/public%20SDKs-4-1677ff?style=for-the-badge" alt="4 public SDKs" />
-	<img src="https://img.shields.io/badge/private%20systems-4%2B-1677ff?style=for-the-badge" alt="private systems" />
+  <img src="https://img.shields.io/badge/public%20codebases-6-1677ff?style=for-the-badge" alt="6 public codebases" />
+  <img src="https://img.shields.io/badge/public%20SDKs-4-1677ff?style=for-the-badge" alt="4 public SDKs" />
+  <img src="https://img.shields.io/badge/client%20platforms-5-1677ff?style=for-the-badge" alt="5 client platforms" />
 </p>
 
-- 1 core Apikee web codebase.
+- 6 public codebases: platform, documentation, and four SDK repositories.
 - 4 public SDKs: Node.js, Python, .NET, and Java.
-- 1 architecture image showing the public platform and internal services.
+- 5 client platforms: web, Windows, macOS, iOS/iPadOS, and Android.
+- Shared signing-key rings, environment constraints, verification error codes, and server-mode APIs across the SDKs.
 
-## Architecture
+## Platform Highlights
 
-![Apikee architecture diagram](architecture.png)
-
-The short version: the SDKs create and verify keys locally, the Apikee runtime lives in Docker, and the surrounding private services handle licensing, authentication, email, storage, logging, and database work.
+- Organizations, projects, environments, API keys, clients, and recent validated requests.
+- Key-health findings for unused, expired, never-used, and non-expiring keys.
+- App-lock, secure clipboard handling, and screen-capture protections on native clients.
+- Per-request API-key verification with optional server-side revocation and policy checks.
+- Local SDK verification with signing-key rotation and a consistent JSON payload format.
 
 ## Links
 
-- [Apikee docs](https://apikee.com/docs) - product documentation, including OAuth and OpenID integrations.
-- [Docker image source](https://hub.docker.com/r/usmhic/apikee) - the container definition for the Apikee runtime.
-- [AI Premium License](https://apikee.com/billing/upgrade?plan=premium) - premium AI licensing and upgrade flow.
+- [Apikee documentation](https://docs.apikee.dev)
+- [Node.js package](https://www.npmjs.com/package/apikee)
+- [Python package](https://pypi.org/project/apikee/)
+- [.NET package](https://www.nuget.org/packages/Apikee/)
+- [Java package](https://central.sonatype.com/artifact/dev.apikee/apikee-spring)
+- [Apikee server image](https://hub.docker.com/r/usmhic/apikee)
+- [AI Premium License](https://apikee.com/billing/upgrade?plan=premium)
 
 ## Contributing
 
