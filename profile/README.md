@@ -34,6 +34,8 @@ The other workspace projects support the broader Apikee product and infrastructu
 
 ## Architecture
 
+New here? Start with the [20-minute Space Cantina tutorial](https://apikee.com/docs/learn/space-cantina), then read [how Apikee is built](https://apikee.com/docs/architecture), [where to host each part](https://apikee.com/docs/architecture/hosting) and [how it scales](https://apikee.com/docs/architecture/scaling).
+
 ![Apikee architecture diagram](architecture.png)
 
 The short version: the SDKs create and verify keys locally, the Apikee runtime lives in Docker, and the surrounding private services handle licensing, authentication, email, storage, logging, and database work.
@@ -55,6 +57,7 @@ Want to help? Start here:
 - [Java contribution guide](https://github.com/apikee-dev/java/blob/main/CONTRIBUTING.md)
 
 Keep changes focused, add tests when behavior changes, and match the style already used in the target package.
+AI coding assistants are welcome: every repository has an `AGENTS.md` (also read by Claude Code through `CLAUDE.md`) with its commands, layout and rules.
 Report vulnerabilities privately as described in the [security policy](https://github.com/apikee-dev/.github/blob/main/SECURITY.md), and follow the [code of conduct](https://github.com/apikee-dev/.github/blob/main/CODE_OF_CONDUCT.md).
 
 ## Contact
