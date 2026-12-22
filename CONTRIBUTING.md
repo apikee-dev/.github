@@ -3,8 +3,8 @@
 Thanks for helping. Each repository has its own `CONTRIBUTING.md` with setup steps and checks;
 this file is the default for repositories that don't.
 
-- **Branches.** `main` is released. `dev` is the integration branch. Branch from `dev`
-  (`feat/…`, `fix/…`, `docs/…`, `chore/…`, `ci/…`) and open pull requests against `dev`.
+- **Branches.** `main` is the only long-lived branch. Branch from `main`
+  (`feat/…`, `fix/…`, `docs/…`, `chore/…`, `ci/…`) and open pull requests against `main`.
 - **Commits and titles.** Use [Conventional Commits](https://www.conventionalcommits.org/), for
   example `fix(node): reject expired keys`. Releases and changelogs are generated from them.
 - **Tests.** Add or update tests when behaviour changes, and run the repository's checks before

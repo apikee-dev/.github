@@ -6,8 +6,8 @@ documentation site.
 
 ## Supported versions
 
-Security fixes go into the latest release of each package and app. Pre-release builds from the
-`dev` branch are for testing and are not supported. Please upgrade to the latest release before
+Security fixes go into the latest release of each package and app. Older `-dev` pre-release
+builds were for testing and are not supported. Please upgrade to the latest release before
 reporting, if you can.
 
 | Component | Supported |
