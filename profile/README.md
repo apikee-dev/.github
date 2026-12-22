@@ -1,38 +1,33 @@
 # Apikee
 
-Apikee is an API key platform for building and securing products across multiple runtimes.
+**API key management and developer SDKs.** Create, verify and rotate API keys in your own
+service, with SDKs for Node.js, Python, Java and .NET, a web dashboard and native apps.
+
+Every repository in this organization is open source under the [MIT licence](https://github.com/apikee-dev/node/blob/main/LICENSE).
 
 <p>
-  <img src="https://img.shields.io/badge/Open%20Source-5%20codebases-1677ff?style=for-the-badge" alt="5 codebases" />
-  <img src="https://img.shields.io/badge/SDKs-4%20packages-1677ff?style=for-the-badge" alt="4 SDKs" />
-  <img src="https://img.shields.io/badge/Docs-apikee.com%2Fdocs-1677ff?style=for-the-badge" alt="Docs" />
+  <img src="https://img.shields.io/badge/open%20source-MIT-1677ff?style=for-the-badge" alt="Open source, MIT licence" />
+  <img src="https://img.shields.io/badge/SDKs-Node%20%C2%B7%20Python%20%C2%B7%20Java%20%C2%B7%20.NET-1677ff?style=for-the-badge" alt="SDKs for Node.js, Python, Java and .NET" />
+  <img src="https://img.shields.io/badge/docs-apikee.com%2Fdocs-1677ff?style=for-the-badge" alt="Docs at apikee.com/docs" />
 </p>
 
-## What’s here
+## Repositories
 
-- [Apikee codebase](https://github.com/apikee-dev/apikee) | [docs](https://apikee.com/docs)
-- [Node.js SDK](https://github.com/apikee-dev/node) | [npm](https://www.npmjs.com/package/apikee) | [contributing](https://github.com/apikee-dev/node/blob/main/CONTRIBUTING.md)
-- [Python SDK](https://github.com/apikee-dev/python) | [PyPI](https://pypi.org/project/apikee/) | [contributing](https://github.com/apikee-dev/python/blob/main/CONTRIBUTING.md)
-- [.NET SDK](https://github.com/apikee-dev/dotnet) | [NuGet](https://www.nuget.org/packages/Apikee/) | [contributing](https://github.com/apikee-dev/dotnet/blob/main/CONTRIBUTING.md)
-- [Java SDK](https://github.com/apikee-dev/java) | [Maven Central](https://central.sonatype.com/artifact/dev.apikee/apikee-spring) | [contributing](https://github.com/apikee-dev/java/blob/main/CONTRIBUTING.md)
-- [Apps and web dashboard](https://github.com/apikee-dev/platform) | [releases](https://github.com/apikee-dev/platform/releases) | [contributing](https://github.com/apikee-dev/platform/blob/main/CONTRIBUTING.md)
-- [Documentation site](https://github.com/apikee-dev/docs) | [apikee.com/docs](https://apikee.com/docs) | [contributing](https://github.com/apikee-dev/docs/blob/main/CONTRIBUTING.md)
+| Repository | What it is | Get it |
+| --- | --- | --- |
+| [node](https://github.com/apikee-dev/node) | Node.js SDK for Express, Fastify and Hono, plus the `apikee scan` secret scanner | [npm](https://www.npmjs.com/package/apikee) |
+| [python](https://github.com/apikee-dev/python) | Python SDK for FastAPI, Flask and Starlette | [PyPI](https://pypi.org/project/apikee/) |
+| [java](https://github.com/apikee-dev/java) | Java SDK with Spring Boot auto-configuration | Build from source (not on Maven Central yet) |
+| [dotnet](https://github.com/apikee-dev/dotnet) | .NET SDK for ASP.NET Core with Swagger support | [NuGet](https://www.nuget.org/packages/Apikee/) |
+| [platform](https://github.com/apikee-dev/platform) | Web dashboard and Windows, macOS, iOS and Android apps | [Releases](https://github.com/apikee-dev/platform/releases) |
+| [docs](https://github.com/apikee-dev/docs) | Source of the documentation site | [apikee.com/docs](https://apikee.com/docs) |
 
-The other workspace projects support the broader Apikee product and infrastructure, but they are not open source.
-
-## Quick Stats
-
-<p align="left">
-	<img src="https://img.shields.io/badge/core%20codebases-1-1677ff?style=for-the-badge" alt="1 core codebase" />
-	<img src="https://img.shields.io/badge/public%20SDKs-4-1677ff?style=for-the-badge" alt="4 public SDKs" />
-	<img src="https://img.shields.io/badge/private%20systems-4%2B-1677ff?style=for-the-badge" alt="private systems" />
-</p>
-
-- 1 core Apikee web codebase.
-- 4 public SDKs: Node.js, Python, .NET, and Java.
-- 1 architecture image showing the public platform and internal services.
+Each repository has a README with a quick start, a `CONTRIBUTING.md`, an `AGENTS.md` for AI coding
+assistants, and issue and pull request templates. `main` is the only long-lived branch everywhere.
 
 ## Architecture
+
+New here? Start with the [20-minute Space Cantina tutorial](https://apikee.com/docs/learn/space-cantina), then read [how Apikee is built](https://apikee.com/docs/architecture), [where to host each part](https://apikee.com/docs/architecture/hosting) and [how it scales](https://apikee.com/docs/architecture/scaling).
 
 ![Apikee architecture diagram](architecture.png)
 
@@ -48,13 +43,15 @@ The short version: the SDKs create and verify keys locally, the Apikee runtime l
 
 Want to help? Start here:
 
-- [Apikee contribution guide](https://github.com/apikee-dev/apikee/blob/dev/CONTRIBUTING.md)
 - [Node.js contribution guide](https://github.com/apikee-dev/node/blob/main/CONTRIBUTING.md)
 - [Python contribution guide](https://github.com/apikee-dev/python/blob/main/CONTRIBUTING.md)
 - [.NET contribution guide](https://github.com/apikee-dev/dotnet/blob/main/CONTRIBUTING.md)
 - [Java contribution guide](https://github.com/apikee-dev/java/blob/main/CONTRIBUTING.md)
+- [Apps contribution guide](https://github.com/apikee-dev/platform/blob/main/CONTRIBUTING.md)
+- [Docs contribution guide](https://github.com/apikee-dev/docs/blob/main/CONTRIBUTING.md)
 
 Keep changes focused, add tests when behavior changes, and match the style already used in the target package.
+AI coding assistants are welcome: every repository has an `AGENTS.md` (also read by Claude Code through `CLAUDE.md`) with its commands, layout and rules.
 Report vulnerabilities privately as described in the [security policy](https://github.com/apikee-dev/.github/blob/main/SECURITY.md), and follow the [code of conduct](https://github.com/apikee-dev/.github/blob/main/CODE_OF_CONDUCT.md).
 
 ## Contact
