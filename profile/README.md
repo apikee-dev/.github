@@ -11,10 +11,12 @@ Apikee is an API key platform for building and securing products across multiple
 ## What’s here
 
 - [Apikee codebase](https://github.com/apikee-dev/apikee) | [docs](https://apikee.com/docs)
-- [Node.js SDK](https://www.npmjs.com/package/apikee) | [npm](https://www.npmjs.com/package/apikee) | [contributing](https://github.com/apikee-dev/node/blob/main/CONTRIBUTING.md)
-- [Python SDK](https://pypi.org/project/apikee/) | [PyPI](https://pypi.org/project/apikee/) | [contributing](https://github.com/apikee-dev/python/blob/main/CONTRIBUTING.md)
-- [.NET SDK](https://www.nuget.org/packages/Apikee) | [NuGet](https://www.nuget.org/packages/Apikee/) | [contributing](https://github.com/apikee-dev/dotnet/blob/main/CONTRIBUTING.md)
-- [Java SDK](https://central.sonatype.com/artifact/org.apikee-dev/apikee) | [Maven Central](https://central.sonatype.com/artifact/dev.apikee/apikee-spring) | [contributing](https://github.com/apikee-dev/java/blob/main/CONTRIBUTING.md)
+- [Node.js SDK](https://github.com/apikee-dev/node) | [npm](https://www.npmjs.com/package/apikee) | [contributing](https://github.com/apikee-dev/node/blob/main/CONTRIBUTING.md)
+- [Python SDK](https://github.com/apikee-dev/python) | [PyPI](https://pypi.org/project/apikee/) | [contributing](https://github.com/apikee-dev/python/blob/main/CONTRIBUTING.md)
+- [.NET SDK](https://github.com/apikee-dev/dotnet) | [NuGet](https://www.nuget.org/packages/Apikee/) | [contributing](https://github.com/apikee-dev/dotnet/blob/main/CONTRIBUTING.md)
+- [Java SDK](https://github.com/apikee-dev/java) | [Maven Central](https://central.sonatype.com/artifact/dev.apikee/apikee-spring) | [contributing](https://github.com/apikee-dev/java/blob/main/CONTRIBUTING.md)
+- [Apps and web dashboard](https://github.com/apikee-dev/platform) | [releases](https://github.com/apikee-dev/platform/releases) | [contributing](https://github.com/apikee-dev/platform/blob/main/CONTRIBUTING.md)
+- [Documentation site](https://github.com/apikee-dev/docs) | [apikee.com/docs](https://apikee.com/docs) | [contributing](https://github.com/apikee-dev/docs/blob/main/CONTRIBUTING.md)
 
 The other workspace projects support the broader Apikee product and infrastructure, but they are not open source.
 
@@ -53,6 +55,7 @@ Want to help? Start here:
 - [Java contribution guide](https://github.com/apikee-dev/java/blob/main/CONTRIBUTING.md)
 
 Keep changes focused, add tests when behavior changes, and match the style already used in the target package.
+Report vulnerabilities privately as described in the [security policy](https://github.com/apikee-dev/.github/blob/main/SECURITY.md), and follow the [code of conduct](https://github.com/apikee-dev/.github/blob/main/CODE_OF_CONDUCT.md).
 
 ## Contact
 
