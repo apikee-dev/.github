@@ -12,7 +12,7 @@ reporting, if you can.
 
 | Component | Supported |
 | --- | --- |
-| Latest minor release of each SDK (npm `apikee`, PyPI `apikee`, Maven `dev.apikee:apikee-spring`, NuGet `Apikee`) | Yes |
+| Latest minor release of each SDK (npm `apikee`, PyPI `apikee`, Maven `dev.apikee:apikee-spring` once published, NuGet `Apikee`) | Yes |
 | Latest release of the server image and the apps | Yes |
 | Older releases and `-dev` pre-releases | No |
 

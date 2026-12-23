@@ -11,6 +11,42 @@ Every repository in this organization is open source under the [MIT licence](htt
   <img src="https://img.shields.io/badge/docs-apikee.com%2Fdocs-1677ff?style=for-the-badge" alt="Docs at apikee.com/docs" />
 </p>
 
+**[Documentation](https://apikee.com/docs)** · **[Quickstart](https://apikee.com/docs/getting-started/quickstart)** · **[Tutorial](https://apikee.com/docs/learn/space-cantina)** · **[Architecture](https://apikee.com/docs/architecture)** · **[Security](https://github.com/apikee-dev/.github/blob/main/SECURITY.md)**
+
+## How it works
+
+1. **Your service issues a key** with the SDK: a signed key that carries the tenant, scopes, expiry
+   and environment.
+2. **The SDK verifies each request locally**, with no network call: the key's signature and claims
+   are checked against your secret. Several active secrets let you rotate without downtime.
+3. **Your handlers read the claims** (tenant, scopes) and make authorization decisions.
+4. **Optional server mode** connects the SDK to a self-hosted Apikee instance for server-side
+   validation, policies, the dashboard and analytics.
+
+Read [API keys](https://apikee.com/docs/concepts/keys) for what a key contains, and the
+[security model](https://apikee.com/docs/security/overview) for what local verification guarantees
+and its known limits.
+
+## Get started
+
+Generate a secret, install the SDK for your stack, and protect a route:
+
+```bash
+export APIKEE_SECRET=$(openssl rand -hex 32)
+```
+
+| Stack | Install | Frameworks | Guide |
+| --- | --- | --- | --- |
+| Node.js 22+ | `npm install apikee` | Express, Fastify, Hono | [Node.js SDK](https://apikee.com/docs/sdks/node) |
+| Python | `pip install apikee` | FastAPI, Flask, Starlette | [Python SDK](https://apikee.com/docs/sdks/python) |
+| Java | Build from source (not on Maven Central yet) | Spring Boot auto-configuration | [Java SDK](https://apikee.com/docs/sdks/java) |
+| .NET 10 | `dotnet add package Apikee` | ASP.NET Core, Swashbuckle | [.NET SDK](https://apikee.com/docs/sdks/dotnet) |
+
+The Node.js and Python SDKs read `APIKEE_SECRET` directly; in Java you map it under `apikee.secrets`
+in `application.yml`, and .NET reads it as `Apikee__Secret`. Each SDK also adds the key scheme to Swagger or OpenAPI, so every protected route shows a lock. The
+[quickstart](https://apikee.com/docs/getting-started/quickstart) shows the same flow in all four
+languages.
+
 ## Repositories
 
 | Repository | What it is | Get it |
@@ -20,14 +56,33 @@ Every repository in this organization is open source under the [MIT licence](htt
 | [java](https://github.com/apikee-dev/java) | Java SDK with Spring Boot auto-configuration | Build from source (not on Maven Central yet) |
 | [dotnet](https://github.com/apikee-dev/dotnet) | .NET SDK for ASP.NET Core with Swagger support | [NuGet](https://www.nuget.org/packages/Apikee/) |
 | [platform](https://github.com/apikee-dev/platform) | Web dashboard and Windows, macOS, iOS and Android apps | [Releases](https://github.com/apikee-dev/platform/releases) |
-| [docs](https://github.com/apikee-dev/docs) | Source of the documentation site | [apikee.com/docs](https://apikee.com/docs) |
+| [docs](https://github.com/apikee-dev/docs) | Source of the documentation site: a static Next.js site deployed to GitHub Pages | [apikee.com/docs](https://apikee.com/docs) |
+| [.github](https://github.com/apikee-dev/.github) | This profile and the default security policy, code of conduct and contributing guide | — |
 
 Each repository has a README with a quick start, a `CONTRIBUTING.md`, an `AGENTS.md` for AI coding
 assistants, and issue and pull request templates. `main` is the only long-lived branch everywhere.
 
-## Architecture
+## Documentation
 
-New here? Start with the [20-minute Space Cantina tutorial](https://apikee.com/docs/learn/space-cantina), then read [how Apikee is built](https://apikee.com/docs/architecture), [where to host each part](https://apikee.com/docs/architecture/hosting) and [how it scales](https://apikee.com/docs/architecture/scaling).
+The [documentation site](https://apikee.com/docs) covers:
+
+| Section | What you'll find |
+| --- | --- |
+| [Getting started](https://apikee.com/docs/getting-started/quickstart) | Quickstart, configuration and self-hosting |
+| [Learn](https://apikee.com/docs/learn/space-cantina) | The 20-minute Space Cantina tutorial |
+| [Concepts](https://apikee.com/docs/concepts) | Keys, scopes, clients, endpoints and workspaces |
+| [SDKs](https://apikee.com/docs/sdks) | Node.js, Python, Java and .NET reference |
+| [Platform](https://apikee.com/docs/platform/openapi) | OpenAPI, developer portal, analytics and AI features |
+| [Apps](https://apikee.com/docs/apps) | Web dashboard, desktop and mobile apps |
+| [Architecture](https://apikee.com/docs/architecture) | How Apikee is built, [where to host each part](https://apikee.com/docs/architecture/hosting) and [how it scales](https://apikee.com/docs/architecture/scaling) |
+| [Security](https://apikee.com/docs/security/overview) | Security model, secret scanning and vulnerability reporting |
+| [Administration](https://apikee.com/docs/administration/setup) | Setup, authentication and teams |
+| [API](https://apikee.com/docs/api) | REST API for projects, clients, endpoints and validation |
+
+Every page is also available as Markdown, and [`llms.txt`](https://apikee.com/docs/llms.txt) lists
+them all for AI tools.
+
+## Architecture
 
 ![Apikee architecture diagram](architecture.png)
 
