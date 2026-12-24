@@ -1,51 +1,44 @@
 # Security policy
 
-This policy covers every repository in the [apikee-dev](https://github.com/apikee-dev) organization: the Apikee
-server, the web dashboard and native apps, the Node.js, Python, Java and .NET SDKs, and the documentation.
+This policy covers every repository in the [apikee-dev](https://github.com/apikee-dev) organization:
+the server, the web dashboard and native apps, the Node.js, Python, Java and .NET SDKs, and the
+documentation site.
 
 ## Supported versions
 
-| Version | Supported |
+Security fixes go into the latest release of each package and app. Older `-dev` pre-release
+builds were for testing and are not supported. Please upgrade to the latest release before
+reporting, if you can.
+
+| Component | Supported |
 | --- | --- |
-| Latest stable release (`main`, image tag `:latest`) | Yes |
-| Latest pre-release (`dev`, image tag `:dev`) | Yes, fixes land here first |
-| Older releases | No. Upgrade to the latest stable release |
+| Latest minor release of each SDK (npm `apikee`, PyPI `apikee`, Maven `dev.apikee:apikee-spring` once published, NuGet `Apikee`) | Yes |
+| Latest release of the server image and the apps | Yes |
+| Older releases and `-dev` pre-releases | No |
 
 ## Reporting a vulnerability
 
-**Do not open a public issue, discussion or pull request for a vulnerability.**
+Please do not open a public issue, discussion or pull request for a security problem.
 
-1. Open the affected repository on GitHub, go to **Security → Report a vulnerability**, and submit a private
-   report. Only maintainers can see it.
-2. If that button is not available, email the contact address on the
-   [Apikee organization profile](https://github.com/apikee-dev) with the subject "Security report" and a
-   one-line summary. Leave out the details; we will reply with a private channel.
+1. Open a private report on the affected repository: **Security** tab → **Report a vulnerability**
+   (GitHub private vulnerability reporting). The
+   [security reporting page](https://apikee.com/docs/security/reporting) lists the repository for
+   each component.
+2. If the **Report a vulnerability** button is missing, open a public issue titled
+   "Security contact request", with no details, and a maintainer will reach out to take the
+   report privately.
 
-Please include:
-
-- the repository, version or commit, and how it is deployed (self-hosted image, SDK version, app version);
-- steps to reproduce, and what an attacker gains;
-- whether you believe it is already being exploited.
-
-**Never include real credentials** in a report: no API keys, signing secrets, tokens, passwords or customer data.
-Use synthetic values that look like the real format. If you came across a real credential, tell us where you saw
-it, not what it is.
+Include what you can: the component and version, steps to reproduce, the impact you see, and any
+proof of concept. Never include real API keys or secrets; use synthetic values.
 
 ## What happens next
 
-We will confirm we received the report, work out its severity with you, and fix it on `dev` first. Once a
-release with the fix is out, we publish a GitHub security advisory and credit you if you want to be named.
-Please give us a reasonable chance to release a fix before you disclose publicly.
+We confirm that we received the report, investigate, and keep you updated until it is resolved.
+Once a fix is released we publish a GitHub security advisory and credit you, unless you ask us not to.
 
-## Known limitations
+## Scope
 
-Some weaknesses are already known and documented, with their status, in the server's
-[security audit](https://github.com/apikee-dev/apikee/blob/dev/docs/security/AUDIT.md) and on the
-[security model](https://apikee.com/docs/security/overview) page. Reports that add new impact to those items
-are welcome.
-
-## Good-faith research
-
-We will not pursue action against research that follows this policy: test only against your own installation or
-accounts, don't access or change other people's data, don't degrade service for others, and stop and report as
-soon as you find a problem.
+Before reporting, read the [security model](https://apikee.com/docs/security/overview). It describes
+what local key verification guarantees and its known limits (for example, a key revoked on the
+server is still accepted by services that verify keys fully offline until it expires). Behaviour
+described there as a known limitation is not a vulnerability, but we welcome ideas to improve it.

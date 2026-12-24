@@ -1,39 +1,20 @@
 # Contributing to Apikee
 
-Apikee is open source under the MIT License. Each repository has its own `CONTRIBUTING.md` with setup and test
-commands; this page holds the rules they share.
+Thanks for helping. Each repository has its own `CONTRIBUTING.md` with setup steps and checks;
+this file is the default for repositories that don't.
 
-| Repository | What it holds |
-| --- | --- |
-| [apikee](https://github.com/apikee-dev/apikee) | The server: API, console and Docker image |
-| [platform](https://github.com/apikee-dev/platform) | Web dashboard and native Windows, macOS, iOS and Android apps |
-| [node](https://github.com/apikee-dev/node), [python](https://github.com/apikee-dev/python), [java](https://github.com/apikee-dev/java), [dotnet](https://github.com/apikee-dev/dotnet) | SDKs |
-| [docs](https://github.com/apikee-dev/docs) | The documentation site at apikee.com/docs |
+- **Branches.** `main` is the only long-lived branch. Branch from `main`
+  (`feat/…`, `fix/…`, `docs/…`, `chore/…`, `ci/…`) and open pull requests against `main`.
+- **Commits and titles.** Use [Conventional Commits](https://www.conventionalcommits.org/), for
+  example `fix(node): reject expired keys`. Releases and changelogs are generated from them.
+- **Tests.** Add or update tests when behaviour changes, and run the repository's checks before
+  opening a pull request.
+- **No real credentials** in code, tests, fixtures, screenshots or issues. Use obviously synthetic values.
+- **Docs match the code.** Update the README and, where relevant, the
+  [docs site](https://github.com/apikee-dev/docs) in the same change.
 
-## How changes flow
+- **AI assistants.** Welcome. Follow the repository's `AGENTS.md`, review every line you
+  submit, run the checks, and say in the pull request that it was AI-assisted.
 
-1. Open an issue first for anything larger than a small fix, so the approach can be agreed.
-2. Branch from `dev` and open the pull request against `dev`.
-3. Use [Conventional Commits](https://www.conventionalcommits.org/) for the pull request title (`feat: …`,
-   `fix(sdk): …`, `docs: …`). Release notes are generated from them.
-4. CI must pass. Pushes to `dev` publish pre-releases; `main` publishes stable releases.
-
-## Rules for every change
-
-- **No real credentials, ever.** Not in code, tests, fixtures, logs, screenshots, issues or commit messages. Use
-  synthetic values and placeholders such as `<your-api-key>`.
-- **Secrets stay secret at runtime.** Don't log, print, return in errors or send to analytics any key, signing
-  secret, token or password. Log a fingerprint or prefix if you need to identify one.
-- **Don't change key formats or public APIs silently.** If a change affects stored data, the key format, a
-  public API or an SDK option, describe the migration in the pull request.
-- **Tests for behaviour changes.** A security fix needs a test that fails without it.
-- **Docs match the code.** Update the README and the docs site in the same change. Don't document features that
-  aren't built; mark partial ones clearly.
-
-## Security issues
-
-Don't open a public issue. Follow the [security policy](SECURITY.md).
-
-## Code of conduct
-
+Security issues: follow the [security policy](SECURITY.md), not a public issue.
 Everyone taking part follows the [code of conduct](CODE_OF_CONDUCT.md).
