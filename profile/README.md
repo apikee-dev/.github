@@ -11,7 +11,7 @@ Every repository in this organization is open source under the [MIT licence](htt
   <img src="https://img.shields.io/badge/docs-apikee.com%2Fdocs-1677ff?style=for-the-badge" alt="Docs at apikee.com/docs" />
 </p>
 
-**[Documentation](https://apikee.com/docs)** · **[Quickstart](https://apikee.com/docs/getting-started/quickstart)** · **[Tutorial](https://apikee.com/docs/learn/space-cantina)** · **[Architecture](https://apikee.com/docs/architecture)** · **[Security](https://github.com/apikee-dev/.github/blob/main/SECURITY.md)**
+**[Documentation](https://apikee.com/docs)** · **[Quickstart](https://apikee.com/docs/getting-started/quickstart)** · **[Tutorial](https://apikee.com/docs/learn/space-cantina)** · **[Examples](https://apikee.com/docs/examples)** · **[Architecture](https://apikee.com/docs/architecture)** · **[Security](https://github.com/apikee-dev/.github/blob/main/SECURITY.md)**
 
 ## How it works
 
@@ -57,6 +57,7 @@ languages.
 | [dotnet](https://github.com/apikee-dev/dotnet) | .NET SDK for ASP.NET Core with Swagger support | [NuGet](https://www.nuget.org/packages/Apikee/) |
 | [platform](https://github.com/apikee-dev/platform) | Web dashboard and Windows, macOS, iOS and Android apps | [Releases](https://github.com/apikee-dev/platform/releases) |
 | [docs](https://github.com/apikee-dev/docs) | Source of the documentation site: a static Next.js site deployed to GitHub Pages | [apikee.com/docs](https://apikee.com/docs) |
+| [apikee-dev](https://github.com/apikee-dev/apikee-dev) | The website: one interactive page that explains Apikee and mints a real key in your browser | GitHub Pages |
 | [.github](https://github.com/apikee-dev/.github) | This profile and the default security policy, code of conduct and contributing guide | — |
 
 Each repository has a README with a quick start, a `CONTRIBUTING.md`, an `AGENTS.md` for AI coding
@@ -72,6 +73,7 @@ The [documentation site](https://apikee.com/docs) covers:
 | [Learn](https://apikee.com/docs/learn/space-cantina) | The 20-minute Space Cantina tutorial |
 | [Concepts](https://apikee.com/docs/concepts) | Keys, scopes, clients, endpoints and workspaces |
 | [SDKs](https://apikee.com/docs/sdks) | Node.js, Python, Java and .NET reference |
+| [Examples](https://apikee.com/docs/examples) | A runnable example API for every supported framework |
 | [Platform](https://apikee.com/docs/platform/openapi) | OpenAPI, developer portal, analytics and AI features |
 | [Apps](https://apikee.com/docs/apps) | Web dashboard, desktop and mobile apps |
 | [Architecture](https://apikee.com/docs/architecture) | How Apikee is built, [where to host each part](https://apikee.com/docs/architecture/hosting) and [how it scales](https://apikee.com/docs/architecture/scaling) |
